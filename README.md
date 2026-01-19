@@ -1,0 +1,2 @@
+# Healthcare-Analysis-and-Insights-Excel-Capstone-Project-
+This project focuses on analyzing a comprehensive healthcare dataset containing patient demographics, medical examinations, and hospitalization records. The objective is to uncover meaningful patterns related to patient health indicators and healthcare costs. Tools &amp; Technologies  Microsoft Excel  Pivot Tables  VLOOKUP  Charts &amp; Data Visualization
